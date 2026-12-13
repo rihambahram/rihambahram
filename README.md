@@ -45,9 +45,10 @@ Explore my selected architectural and landscape projects through original drawin
 
 **[Explore My Portfolio](https://rihambahram.github.io/)**
 
-## Recognition
+## Recognition & Media
 
-- Published in the [RIBA President's Medals](https://www.presidentsmedals.com/Entry-60811)
+- Published in the [RIBA President's Medals](https://www.presidentsmedals.com/Entry-60811).
+- Featured by the Royal Norwegian Embassy in Cairo, highlighting my architectural journey from Alexandria to Oslo and my professional experience at Snøhetta. [Watch the Interview](https://lnkd.in/p/ddmvJmXB).
 
 ## Connect
 
